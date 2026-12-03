@@ -17,6 +17,7 @@ Lloc web estàtic per a **SHIZEN 自然**, un restaurant fictici ambientat al se
 ├── nosaltres.html
 ├── contacte.html
 └── privadesa.html
+```
 
 ## Contingut del web
 
