@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulari de contacte i reserves encriptades per a SHIZEN 自然 a Japantown, Night City.">
+    <meta name="author" content="Adrián">
+    <title>SHIZEN 自然 | Contacte</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="contenidor-capcalera">
+            <h1>SHIZEN <span class="segell">自然</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">INICI</a></li>
+                    <li><a href="menus.html">MENÚS</a></li>
+                    <li><a href="galeria.html">GALERIA</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="graella-contacte">
+        <section>
+            <h2>Dades de Localització</h2>
+            <ul>
+                <li><strong>Adreça:</strong> Carreró Sakura 44, Sector Japantown, Districte de Westbrook (Night City)</li>
+                <li><strong>Freqüència directa:</strong> <a href="tel:+815550199">+81 555-0199</a></li>
+                <li><strong>Correu encriptat:</strong> <a href="mailto:contacte@shizen-nc.net">contacte@shizen-nc.net</a></li>
+            </ul>
+            <div class="caixa-destacada">
+                <h3>Protocol d'Accés</h3>
+                <p>No s'admeten drons d'escorta ni armes pesants a la sala principal. Guarda el teu equip a les taquilles blindades de l'entrada.</p>
+            </div>
+        </section>
+        <section>
+            <h2>Formulari de Reserva i Contacte</h2>
+            <p>Omple els camps per sol·licitar taula o enviar una consulta. Les dades s'esborren automàticament en <time datetime="PT24H">24 hores</time>.</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Sol·licitud de transmissió</legend>
+                    <div class="camp-formulari">
+                        <label for="nom">Nom o àlies:</label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex: V" required>
+                    </div>
+                    <div class="camp-formulari">
+                        <label for="correu">Correu electrònic:</label>
+                        <input type="email" id="correu" name="correu" placeholder="usuari@netcity.nc" required>
+                    </div>
+                    <div class="camp-formulari">
+                        <label for="data">Data de la reserva:</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+                    <div class="camp-formulari">
+                        <label for="menu">Menú o servei:</label>
+                        <select id="menu" name="menu">
+                            <option value="kuro-shio">Menú Kuro-Shio (4.500 €$)</option>
+                            <option value="arrel-crom">Menú Arrel i Crom (12.000 €$)</option>
+                            <option value="llegat-arasaka">Menú Llegat Arasaka (35.000 €$)</option>
+                            <option value="barra">Només Barra de Còctels</option>
+                        </select>
+                    </div>
+                    <div class="camp-formulari">
+                        <label for="missatge">Missatge o notes biomètriques:</label>
+                        <textarea id="missatge" name="missatge" rows="4" placeholder="Indica al·lèrgies o requisits d'implants..."></textarea>
+                    </div>
+                    <div class="camp-casella">
+                        <input type="checkbox" id="consentiment" name="consentiment" required>
+                        <label for="consentiment">He llegit i accepto la <a href="privadesa.html">Política de Privadesa</a> i dono el meu consentiment per al tractament de les dades de reserva.</label>
+                    </div>
+                    <button type="submit" class="boto-enviar">Enviar Sol·licitud</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <time datetime="2077">2077</time> SHIZEN 自然 · Sector Japantown, Districte Westbrook, Night City</p>
+        <nav>
+            <ul>
+                <li><a href="privadesa.html">Política de Privadesa</a></li>
+                <li><a href="nosaltres.html">Sobre Nosaltres</a></li>
+                <li><a href="contacte.html" class="actiu">Contacte i Reserves</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
