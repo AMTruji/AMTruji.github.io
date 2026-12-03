@@ -7,16 +7,16 @@ Lloc web estàtic per a **SHIZEN 自然**, un restaurant fictici ambientat al se
 ## Estructura del projecte
 
 ```text
+├── assets/
+│   └── img/
 ├── css/
 │   └── styles.css
-├── img/
 ├── index.html
 ├── menus.html
 ├── galeria.html
 ├── nosaltres.html
 ├── contacte.html
 └── privadesa.html
-```
 
 ## Contingut del web
 
